@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposer un point | FARZLI</title>
+<meta name="description" content="Proposer un point de collecte, stocké localement.">
+<script>try{var t=localStorage.getItem("farzli:theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<aside class="notice-strip" aria-label="Avertissement">Prototype académique · données fictives</aside>
+<header class="site-header">
+<div class="container site-header__bar">
+<a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="" width="32" height="32">FARZLI</a>
+<div class="site-header__tools">
+<button class="btn btn--ghost" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+<button class="btn btn--ghost nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+<nav class="nav" id="nav" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html" aria-current="page">Proposer un point</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="container">
+<div class="page-head"><h1>Proposer un point</h1>
+<p class="alert alert--warning" role="note" style="margin-block-start:1rem"><strong>Stockage local uniquement.</strong> Votre proposition est enregistrée dans ce navigateur et n’est envoyée à aucune organisation.</p></div>
+<div class="side-layout"><div>
+<noscript><p class="alert alert--error">JavaScript est nécessaire pour enregistrer une proposition.</p></noscript>
+<form id="suggest-form" action="suggest.html" hidden>
+<div class="field"><label for="name">Nom du point *</label><input id="name" name="name" required minlength="3"></div>
+<div class="field"><label for="scity">Ville *</label><select id="scity" name="city" required><option value="">Choisir…</option><option>Sfax</option><option>Sousse</option><option>Tunis</option><option>Autre</option></select></div>
+<div class="field"><label for="area">Quartier *</label><input id="area" name="area" required></div>
+<fieldset class="field"><legend>Matières acceptées *</legend><label class="check"><input type="checkbox" name="materials" value="plastique">Plastique</label><label class="check"><input type="checkbox" name="materials" value="papier-carton">Papier et carton</label><label class="check"><input type="checkbox" name="materials" value="verre">Verre</label><label class="check"><input type="checkbox" name="materials" value="metal">Métal</label><label class="check"><input type="checkbox" name="materials" value="piles">Piles et batteries</label><label class="check"><input type="checkbox" name="materials" value="electronique">Électronique</label><label class="check"><input type="checkbox" name="materials" value="huile">Huile usagée</label><label class="check"><input type="checkbox" name="materials" value="textile">Textile</label></fieldset>
+<div class="field"><label for="desc">Description</label><textarea id="desc" name="description" rows="4" maxlength="500"></textarea></div>
+<div class="field"><label for="author">Votre prénom (facultatif)</label><input id="author" name="author" autocomplete="given-name"></div>
+<button class="btn" type="submit">Enregistrer ma proposition</button>
+</form>
+<div id="form-status" role="status" aria-live="polite" style="margin-block-start:1rem"></div></div>
+<aside class="alert"><h2>Bien proposer un point</h2><p>Indiquez un nom clair, le quartier et les matières. N’ajoutez aucune donnée personnelle sensible.</p></aside></div>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__grid">
+<div><p><strong>FARZLI</strong></p><p class="text-muted">Comprendre le tri des déchets et trouver où recycler, à Sfax.</p></div>
+<nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html" aria-current="page">Proposer un point</a></li></ul></nav>
+<div><p><strong>Avertissement</strong></p><p class="text-muted">FARZLI est un prototype académique, non lié à une municipalité ni à un service officiel. Les points de collecte sont fictifs. Les noms de quartiers sont réels, tout le reste est inventé.</p></div>
+</div>
+<p class="container text-muted" style="margin-block-start:1.5rem">Projet universitaire, 2026 · [Auteur à compléter]</p>
+</footer>
+</body>
+</html>

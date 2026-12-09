@@ -1,0 +1,33 @@
+/* Niveau 1 : valeurs brutes (jamais utilisées directement dans les composants) */
+:root{
+  --green-100:#DDEFE2; --green-500:#1F6B3F; --green-900:#14532D;
+  --neutral-50:#F7F8F4; --white:#FFFFFF; --ink-900:#14231A; --ink-600:#4A5A50; --gray-500:#7F8F84;
+  --amber-100:#FFF1CC; --amber-900:#6B4700; --blue-700:#1D4ED8; --red-700:#B42318; --red-100:#FDECEA;
+  --night-900:#0F1A14; --night-800:#17261D; --night-700:#1F3A2B; --mint-200:#BFE8CE; --mint-400:#5CC38A;
+  --mist-100:#E8F0EA; --mist-400:#A9B9AE; --sage-500:#6F8577; --gold-300:#FFD98A; --gold-950:#3A2D0A;
+  --sky-300:#8FB4FF; --rose-300:#FFB4A9; --rose-950:#3B1411;
+  --space-1:.25rem; --space-2:.5rem; --space-3:.75rem; --space-4:1rem; --space-6:1.5rem; --space-8:2rem; --space-12:3rem;
+  --radius-card:.75rem; --radius-pill:999px;
+  --font-heading:"Outfit",system-ui,"Segoe UI",sans-serif;
+  --font-body:"Inter",system-ui,"Segoe UI",sans-serif;
+  --size-h1:clamp(2rem,1.4rem + 2.5vw,3rem); --size-h2:clamp(1.5rem,1.2rem + 1.2vw,2rem); --size-h3:clamp(1.25rem,1.1rem + .6vw,1.5rem);
+}
+/* Niveau 2 : tokens sémantiques (seuls utilisés par les composants) */
+:root{
+  color-scheme:light;
+  --color-bg:var(--neutral-50); --color-surface:var(--white); --color-text:var(--ink-900); --color-muted:var(--ink-600);
+  --color-brand:var(--green-500); --color-brand-strong:var(--green-900); --color-on-brand:var(--white);
+  --color-border-ui:var(--gray-500); --color-border:#D5DDD3;
+  --color-badge-bg:var(--green-100); --color-badge-text:var(--green-900);
+  --color-fictif-bg:var(--amber-100); --color-fictif-text:var(--amber-900);
+  --color-focus:var(--blue-700); --color-danger:var(--red-700); --color-danger-bg:var(--red-100);
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --color-bg:var(--night-900); --color-surface:var(--night-800); --color-text:var(--mist-100); --color-muted:var(--mist-400);
+  --color-brand:var(--mint-400); --color-brand-strong:var(--mint-200); --color-on-brand:var(--night-900);
+  --color-border-ui:var(--sage-500); --color-border:#2C4034;
+  --color-badge-bg:var(--night-700); --color-badge-text:var(--mint-200);
+  --color-fictif-bg:var(--gold-950); --color-fictif-text:var(--gold-300);
+  --color-focus:var(--sky-300); --color-danger:var(--rose-300); --color-danger-bg:var(--rose-950);
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil | FARZLI</title>
+<meta name="description" content="Plateforme de démonstration sur le tri et le recyclage à Sfax.">
+<script>try{var t=localStorage.getItem("farzli:theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}document.documentElement.classList.add("js")</script>
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<aside class="notice-strip" aria-label="Avertissement">Prototype académique · données fictives</aside>
+<header class="site-header">
+<div class="container site-header__bar">
+<a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="" width="32" height="32">FARZLI</a>
+<div class="site-header__tools">
+<button class="btn btn--ghost" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+<button class="btn btn--ghost nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+<nav class="nav" id="nav" aria-label="Navigation principale"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="container">
+<section class="hero" aria-labelledby="h-hero">
+<div class="stack"><h1 id="h-hero">Trier ses déchets, c’est simple.</h1>
+<p>FARZLI explique le tri des déchets ménagers et présente des points de collecte de démonstration à Sfax.</p>
+<div class="btn-row"><a class="btn" href="points.html">Trouver un point</a><a class="btn btn--secondary" href="guide.html">Lire le guide</a></div></div>
+<div class="hero__media"><picture>
+<source type="image/webp" srcset="assets/images/hero-480.webp 480w, assets/images/hero-960.webp 960w" sizes="(min-width:64rem) 36rem, 100vw">
+<img src="assets/images/hero-960.jpg" alt="" width="960" height="720" fetchpriority="high">
+</picture></div></section>
+<section class="section" aria-labelledby="h-why"><h2 id="h-why">Pourquoi FARZLI ?</h2>
+<div class="grid grid--3" style="margin-block-start:1rem">
+<div class="value"><h3>Comprendre</h3><p>Un guide clair : quoi mettre où, et quoi éviter.</p></div>
+<div class="value"><h3>Localiser</h3><p>Chercher un point par ville et par matière acceptée.</p></div>
+<div class="value"><h3>Participer</h3><p>Proposer un point manquant, enregistré uniquement dans votre navigateur.</p></div></div></section>
+<section class="section" aria-labelledby="h-go"><h2 id="h-go">Par où commencer ?</h2>
+<div class="grid grid--3" style="margin-block-start:1rem">
+<div class="value stack"><h3>Guide du tri</h3><p>Trouvez la règle pour chaque matière.</p><a class="btn btn--secondary" href="guide.html">Ouvrir le guide</a></div>
+<div class="value stack"><h3>Points de collecte</h3><p>Parcourez les points de démonstration.</p><a class="btn btn--secondary" href="points.html">Voir les points</a></div>
+<div class="value stack"><h3>Proposer un point</h3><p>Suggérez un point (stockage local).</p><a class="btn btn--secondary" href="suggest.html">Proposer</a></div></div></section>
+<section class="section" aria-labelledby="h-how"><h2 id="h-how">Comment ça marche</h2>
+<ol class="steps" style="margin-block-start:1rem"><li>Identifiez la matière dans le guide.</li><li>Cherchez un point qui l’accepte.</li><li>Consultez la fiche avant de vous déplacer.</li></ol>
+<figure class="illus"><picture><source type="image/webp" srcset="assets/images/bacs-400.webp 400w, assets/images/bacs-800.webp 800w" sizes="(min-width:40rem) 32rem, 100vw"><img src="assets/images/bacs-800.jpg" alt="Illustration de trois bacs de tri : papier, verre et plastique" width="800" height="400" loading="lazy" decoding="async"></picture></figure></section>
+<div class="section">
+  <p class="alert alert--warning" role="note">
+    <strong>Prototype académique.</strong>
+    Les points de collecte, adresses de quartier, horaires et descriptions sont des données fictives de démonstration. FARZLI n’est pas un service officiel.
+  </p>
+</div>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__grid">
+<div><p><strong>FARZLI</strong></p><p class="text-muted">Comprendre le tri des déchets et trouver où recycler, à Sfax.</p></div>
+<nav aria-label="Pied de page"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+<div><p><strong>Avertissement</strong></p><p class="text-muted">FARZLI est un prototype académique, non lié à une municipalité ni à un service officiel. Les points de collecte sont fictifs. Les noms de quartiers sont réels, tout le reste est inventé.</p></div>
+</div>
+<p class="container text-muted" style="margin-block-start:1.5rem">Projet universitaire, 2026 · [Auteur à compléter]</p>
+</footer>
+</body>
+</html>

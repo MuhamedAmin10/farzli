@@ -1,0 +1,12 @@
+{
+  "_note": "DONNÉES FICTIVES DE DÉMONSTRATION générées par IA. Prototype académique.",
+  "materials": {"plastique":"Plastique","papier-carton":"Papier et carton","verre":"Verre","metal":"Métal","piles":"Piles et batteries","electronique":"Électronique","huile":"Huile usagée","textile":"Textile"},
+  "points": [
+    {"id":"sfx-01","name":"Point Vert Centre","city":"Sfax","area":"Sfax El Jadida","materials":["plastique","papier-carton","verre"],"hours":"Lun–Sam, 8h–17h","description":"Point de dépôt fictif pour les emballages ménagers du quotidien, utilisé pour la démonstration.","tips":"Rincez et videz les emballages avant de les déposer.","fictional":true},
+    {"id":"sfx-02","name":"Espace Tri Médina","city":"Sfax","area":"Médina","materials":["papier-carton","verre"],"hours":"Lun–Ven, 9h–16h","description":"Espace fictif de dépôt de papier, carton et bouteilles en verre, imaginé pour le prototype.","tips":"Aplatissez les cartons pour gagner de la place.","fictional":true},
+    {"id":"sfx-03","name":"Station Recyclage Route Gremda","city":"Sfax","area":"Route Gremda","materials":["plastique","metal","piles"],"hours":"Mar–Dim, 8h30–18h","description":"Station fictive acceptant plastiques, canettes et piles usagées, créée pour la démonstration.","tips":"Séparez les piles des autres déchets, dans un sachet.","fictional":true},
+    {"id":"sfx-04","name":"Éco-Corner Sakiet Ezzit","city":"Sfax","area":"Sakiet Ezzit","materials":["plastique","textile"],"hours":"Mer–Dim, 10h–17h","description":"Coin de collecte fictif pour plastiques et vêtements propres, inventé pour le prototype.","tips":"Déposez les vêtements propres et secs, dans un sac fermé.","fictional":true},
+    {"id":"sou-01","name":"Point Tri Sousse Centre","city":"Sousse","area":"Centre","materials":["plastique","papier-carton"],"hours":"Lun–Sam, 9h–17h","description":"Point fictif hors Sfax, présent pour montrer le filtre par ville.","tips":"Vérifiez toujours auprès d'un service officiel.","fictional":true},
+    {"id":"tun-01","name":"Éco-Point Lac","city":"Tunis","area":"Lac","materials":["electronique","huile"],"hours":"Lun–Ven, 9h–16h","description":"Point fictif hors Sfax pour petits appareils et huile de cuisine usagée, pour la démonstration.","tips":"Conservez l'huile refroidie dans une bouteille fermée.","fictional":true}
+  ]
+}
