@@ -1,0 +1,11 @@
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{font-family:var(--font-body);font-size:1rem;line-height:1.6;background:var(--color-bg);color:var(--color-text)}
+h1,h2,h3{font-family:var(--font-heading);line-height:1.2;color:var(--color-brand-strong)}
+h1{font-size:var(--size-h1)} h2{font-size:var(--size-h2)} h3{font-size:var(--size-h3)}
+p,li{max-width:65ch}
+a{color:var(--color-brand);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:.15em}
+:focus-visible{outline:3px solid var(--color-focus);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

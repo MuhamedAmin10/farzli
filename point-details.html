@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Détail d’un point | FARZLI</title>
+<meta name="description" content="Fiche d’un point de collecte fictif.">
+<script>try{var t=localStorage.getItem("farzli:theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<aside class="notice-strip" aria-label="Avertissement">Prototype académique · données fictives</aside>
+<header class="site-header">
+<div class="container site-header__bar">
+<a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="" width="32" height="32">FARZLI</a>
+<div class="site-header__tools">
+<button class="btn btn--ghost" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+<button class="btn btn--ghost nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+<nav class="nav" id="nav" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="container">
+<nav aria-label="Fil d’Ariane" class="page-head crumbs"><a href="index.html">Accueil</a> › <a href="points.html">Points</a> › <span id="crumb-name">Fiche</span></nav>
+<div class="side-layout"><div>
+<div id="details" class="stack">
+<h1>Fiche d’un point de collecte</h1>
+<p>Les fiches détaillées s’affichent avec JavaScript, à partir d’un identifiant dans l’adresse. Voici les points de démonstration :</p>
+</div>
+<p id="details-message" class="alert alert--error" role="alert" hidden></p>
+<div id="details-fallback" class="stack" style="margin-block-start:1rem"><h2>Tous les points de démonstration</h2>
+<ul><li><a href="points.html#sfx-01">Point Vert Centre</a> : Sfax El Jadida, Sfax (Plastique, Papier et carton, Verre)</li><li><a href="points.html#sfx-02">Espace Tri Médina</a> : Médina, Sfax (Papier et carton, Verre)</li><li><a href="points.html#sfx-03">Station Recyclage Route Gremda</a> : Route Gremda, Sfax (Plastique, Métal, Piles et batteries)</li><li><a href="points.html#sfx-04">Éco-Corner Sakiet Ezzit</a> : Sakiet Ezzit, Sfax (Plastique, Textile)</li><li><a href="points.html#sou-01">Point Tri Sousse Centre</a> : Centre, Sousse (Plastique, Papier et carton)</li><li><a href="points.html#tun-01">Éco-Point Lac</a> : Lac, Tunis (Électronique, Huile usagée)</li></ul>
+<noscript><p class="alert">JavaScript est désactivé : chaque lien ci-dessus ouvre la carte correspondante dans l’annuaire.</p></noscript></div>
+<p style="margin-block-start:1.5rem"><a class="btn btn--secondary" href="points.html">← Retour aux points</a></p></div>
+<aside class="alert alert--warning"><p><strong>Données fictives.</strong> FARZLI est un prototype académique, sans lien avec un service officiel.</p></aside></div>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__grid">
+<div><p><strong>FARZLI</strong></p><p class="text-muted">Comprendre le tri des déchets et trouver où recycler, à Sfax.</p></div>
+<nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+<div><p><strong>Avertissement</strong></p><p class="text-muted">FARZLI est un prototype académique, non lié à une municipalité ni à un service officiel. Les points de collecte sont fictifs. Les noms de quartiers sont réels, tout le reste est inventé.</p></div>
+</div>
+<p class="container text-muted" style="margin-block-start:1.5rem">Projet universitaire, 2026 · [Auteur à compléter]</p>
+</footer>
+</body>
+</html>

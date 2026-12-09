@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Points de collecte | FARZLI</title>
+<meta name="description" content="Annuaire de points de collecte fictifs.">
+<script>try{var t=localStorage.getItem("farzli:theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<aside class="notice-strip" aria-label="Avertissement">Prototype académique · données fictives</aside>
+<header class="site-header">
+<div class="container site-header__bar">
+<a class="logo" href="index.html"><img src="assets/icons/logo.svg" alt="" width="32" height="32">FARZLI</a>
+<div class="site-header__tools">
+<button class="btn btn--ghost" type="button" data-theme-toggle aria-pressed="false">Mode sombre</button>
+<button class="btn btn--ghost nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
+<nav class="nav" id="nav" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html" aria-current="page">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+</div>
+</header>
+<main id="main" class="container">
+<div class="page-head"><h1>Points de collecte</h1>
+<p>Points de démonstration à Sfax, Sousse et Tunis.</p>
+<p class="alert alert--warning" role="note" style="margin-block-start:1rem"><strong>Données fictives.</strong> Aucun de ces points n’existe réellement.</p></div>
+<form class="filters" id="filters" aria-label="Filtrer les points">
+<div class="field" style="margin:0"><label for="q">Recherche</label><input type="search" id="q" name="q" autocomplete="off"></div>
+<div class="field" style="margin:0"><label for="city">Ville</label><select id="city" name="city"><option value="">Toutes</option><option value="Sfax">Sfax</option><option value="Sousse">Sousse</option><option value="Tunis">Tunis</option></select></div>
+<div class="field" style="margin:0"><label for="material">Matière</label><select id="material" name="material"><option value="">Toutes</option><option value="plastique">Plastique</option><option value="papier-carton">Papier et carton</option><option value="verre">Verre</option><option value="metal">Métal</option><option value="piles">Piles et batteries</option><option value="electronique">Électronique</option><option value="huile">Huile usagée</option><option value="textile">Textile</option></select></div>
+<button class="btn btn--ghost" type="reset">Réinitialiser</button></form>
+<p id="result-count" role="status" aria-live="polite" class="text-muted">6 points trouvés</p>
+<p id="empty-state" class="alert" hidden>Aucun point ne correspond à votre recherche. Essayez d’autres filtres.</p>
+<ul class="point-list">
+<li class="point-list__item" data-point data-city="Sfax" data-materials="plastique papier-carton verre" id="sfx-01">
+<article class="point-card">
+<h2 class="point-card__title">Point Vert Centre</h2>
+<p class="point-card__meta">Sfax El Jadida, Sfax</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Plastique</span></li><li><span class="badge">Papier et carton</span></li><li><span class="badge">Verre</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Lun–Sam, 8h–17h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=sfx-01">Voir la fiche<span class="visually-hidden"> de Point Vert Centre</span></a>
+</article></li>
+<li class="point-list__item" data-point data-city="Sfax" data-materials="papier-carton verre" id="sfx-02">
+<article class="point-card">
+<h2 class="point-card__title">Espace Tri Médina</h2>
+<p class="point-card__meta">Médina, Sfax</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Papier et carton</span></li><li><span class="badge">Verre</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Lun–Ven, 9h–16h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=sfx-02">Voir la fiche<span class="visually-hidden"> de Espace Tri Médina</span></a>
+</article></li>
+<li class="point-list__item" data-point data-city="Sfax" data-materials="plastique metal piles" id="sfx-03">
+<article class="point-card">
+<h2 class="point-card__title">Station Recyclage Route Gremda</h2>
+<p class="point-card__meta">Route Gremda, Sfax</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Plastique</span></li><li><span class="badge">Métal</span></li><li><span class="badge">Piles et batteries</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Mar–Dim, 8h30–18h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=sfx-03">Voir la fiche<span class="visually-hidden"> de Station Recyclage Route Gremda</span></a>
+</article></li>
+<li class="point-list__item" data-point data-city="Sfax" data-materials="plastique textile" id="sfx-04">
+<article class="point-card">
+<h2 class="point-card__title">Éco-Corner Sakiet Ezzit</h2>
+<p class="point-card__meta">Sakiet Ezzit, Sfax</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Plastique</span></li><li><span class="badge">Textile</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Mer–Dim, 10h–17h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=sfx-04">Voir la fiche<span class="visually-hidden"> de Éco-Corner Sakiet Ezzit</span></a>
+</article></li>
+<li class="point-list__item" data-point data-city="Sousse" data-materials="plastique papier-carton" id="sou-01">
+<article class="point-card">
+<h2 class="point-card__title">Point Tri Sousse Centre</h2>
+<p class="point-card__meta">Centre, Sousse</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Plastique</span></li><li><span class="badge">Papier et carton</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Lun–Sam, 9h–17h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=sou-01">Voir la fiche<span class="visually-hidden"> de Point Tri Sousse Centre</span></a>
+</article></li>
+<li class="point-list__item" data-point data-city="Tunis" data-materials="electronique huile" id="tun-01">
+<article class="point-card">
+<h2 class="point-card__title">Éco-Point Lac</h2>
+<p class="point-card__meta">Lac, Tunis</p>
+<ul class="badges"><li><span class="badge badge--fictif">Données fictives</span></li><li><span class="badge">Électronique</span></li><li><span class="badge">Huile usagée</span></li></ul>
+<p class="point-card__hours">Horaires fictifs : Lun–Ven, 9h–16h</p>
+<a class="btn btn--secondary point-card__action" href="point-details.html?id=tun-01">Voir la fiche<span class="visually-hidden"> de Éco-Point Lac</span></a>
+</article></li>
+</ul>
+</main>
+<footer class="site-footer">
+<div class="container site-footer__grid">
+<div><p><strong>FARZLI</strong></p><p class="text-muted">Comprendre le tri des déchets et trouver où recycler, à Sfax.</p></div>
+<nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="points.html" aria-current="page">Points de collecte</a></li><li><a href="guide.html">Guide du tri</a></li><li><a href="suggest.html">Proposer un point</a></li></ul></nav>
+<div><p><strong>Avertissement</strong></p><p class="text-muted">FARZLI est un prototype académique, non lié à une municipalité ni à un service officiel. Les points de collecte sont fictifs. Les noms de quartiers sont réels, tout le reste est inventé.</p></div>
+</div>
+<p class="container text-muted" style="margin-block-start:1.5rem">Projet universitaire, 2026 · [Auteur à compléter]</p>
+</footer>
+</body>
+</html>

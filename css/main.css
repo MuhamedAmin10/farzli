@@ -1,0 +1,9 @@
+/* Point d'entrée CSS : ordre des couches puis import de chaque fichier dans sa couche */
+@layer reset, tokens, base, layout, components, utilities;
+@import url("reset.css") layer(reset);
+@import url("fonts.css") layer(base);
+@import url("tokens.css") layer(tokens);
+@import url("base.css") layer(base);
+@import url("layout.css") layer(layout);
+@import url("components/components.css") layer(components);
+@import url("utilities.css") layer(utilities);
